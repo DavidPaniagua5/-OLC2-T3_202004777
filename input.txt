@@ -1,0 +1,10 @@
+if 8 > 7 && 9 > 3 {
+    print("Verdadero");
+} else {
+    print("Falso");
+}
+if 8 < 7 || 9 > 3 {
+    print("Verdadero");
+} else {
+    print("Falso");
+}

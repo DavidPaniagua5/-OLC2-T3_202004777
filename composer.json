@@ -1,0 +1,11 @@
+{
+    "autoload": {
+        "psr-4": {
+            "Context\\": "Context/",
+            "App\\": "App/"
+        }
+    },
+    "require": {
+        "antlr/antlr4-php-runtime": "^0.9.1"
+    }
+}
